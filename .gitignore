@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Sistema
+.DS_Store
+
+# Arquivos temporários e pesados
+temp/
+temp-processing/
+temp-final/
+*.log
+*.mp4
+*.mov
+*.avi
+
+# Builds
+dist/
+build/
+
+# Test coverage
+coverage/
